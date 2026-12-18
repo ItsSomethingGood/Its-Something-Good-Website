@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Phone Storage Reclaimer | Compress iPhone Photos and Videos</title>
-  <meta name="description" content="Scan iPhone photos and videos for free. See estimated storage savings before buying optional on-device compression. One-time purchase, no subscription.">
+  <meta name="description" content="Scan your iPhone for free before paying to compress photos and videos. See a real video comparison, calculate space saved and choose which copy to keep.">
   <link rel="canonical" href="https://itssomethinggood.net/phone-storage-reclaimer.html">
   <meta property="og:title" content="Phone Storage Reclaimer | Compress iPhone Photos and Videos">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://itssomethinggood.net/phone-storage-reclaimer.html">
   <meta property="og:image" content="https://itssomethinggood.net/assets/phone-storage-reclaimer-icon.png">
-  <meta property="og:description" content="Scan iPhone photos and videos for free. See estimated storage savings before buying optional on-device compression. One-time purchase, no subscription.">
+  <meta property="og:description" content="Scan your iPhone for free before paying to compress photos and videos. See a real video comparison, calculate space saved and choose which copy to keep.">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,6 +30,10 @@
     "logo": "https://itssomethinggood.net/assets/its-something-good.webp"
   },
   "@id": "https://itssomethinggood.net/phone-storage-reclaimer.html#app",
+  "screenshot": [
+    "https://itssomethinggood.net/assets/wow-number.webp",
+    "https://itssomethinggood.net/assets/compare-video.webp"
+  ],
   "featureList": [
     "Free photo and video storage estimate",
     "On-device processing",
@@ -56,6 +60,20 @@
     .guide a:not(.button){color:#0d5b91;overflow-wrap:anywhere}
     .guide .actions{margin-top:20px}
     .guide .button{text-align:center}
+    #examples,#calculator{scroll-margin-top:110px}
+    .example{display:grid;grid-template-columns:minmax(0,1fr) 34%;align-items:center;gap:clamp(18px,4vw,38px);padding:24px 0;border-top:1px solid var(--line)}
+    .example h3{font-size:clamp(23px,3vw,29px);line-height:1.2;letter-spacing:-.03em;margin:0}
+    .example img{width:100%;height:auto;display:block;border-radius:16px}
+    .example .step{color:#0d5b91;font-weight:750;font-size:14px;margin:0 0 10px}
+    #calculator{background:#081944;color:white;border-radius:23px;padding:clamp(20px,4vw,34px);margin:14px 0}
+    #calculator h2{margin:0;line-height:1.15}
+    #calculator .note{color:#d4e8ff}
+    .sizes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+    .sizes label{font-weight:650;font-size:16px;min-width:0}
+    .sizes input{display:block;background:white;color:#081944;border:0;border-radius:9px;width:100%;margin-top:6px;padding:12px;font-size:18px}
+    #calculator output{display:block;font-size:clamp(21px,4vw,30px);font-weight:750;color:#83f4e0;line-height:1.25}
+    #calculator button{background:none;color:white;text-decoration:underline;font:inherit;border:0;padding:10px 0;cursor:pointer}
+    @media(max-width:620px){.example{grid-template-columns:1fr}.example img{max-width:246px;margin:auto}.sizes{grid-template-columns:1fr;gap:10px}}
     @media(max-width:520px){.site-header .nav{min-height:60px}.guide .button{width:100%}.guide p{font-size:16px}}
   </style>
 </head>
@@ -68,22 +86,81 @@
     <section class="intro">
       <div class="product"><img src="assets/phone-storage-reclaimer.webp" width="58" height="58" alt="">Phone Storage Reclaimer</div>
       <h1>How much iPhone storage could you reclaim?</h1>
-      <p>Scan your photos and videos for free. Your <strong>WOW Number</strong> estimates how much space you could save by compressing eligible items. The scan leaves your originals untouched.</p>
+      <p>Phone Storage Reclaimer scans photos and videos on your iPhone for free. Your <strong>WOW Number</strong> estimates how much space compression could save. See it before you pay, with your originals untouched.</p>
       <div class="actions">
         <a class="button" href="https://apps.apple.com/app/apple-store/id6813633542?pt=129481244&amp;ct=CompanyWebsite&amp;mt=8">Download &amp; scan free</a>
-        <a href="#how">How it works ↓</a>
+        <a href="#examples">See a real video comparison ↓</a>
       </div>
       <p class="note">iPhone with iOS 16.4 or later. Optional optimization requires a one-time purchase. No subscription.</p>
     </section>
     <p class="note"><a href="iphone-storage-full.html">Storage full and can’t take a photo? Start with these steps.</a></p>
     <section id="how" style="scroll-margin-top:110px">
-      <h2>Keep the memories. Lose the wasted space.</h2>
-      <ol>
-        <li><strong>Choose what to scan.</strong> Give the app access to your Photos library or just the items you select. The estimate covers only what the app can access.</li>
-        <li><strong>Review your estimate.</strong> See your WOW Number before spending anything. If the savings look worthwhile, Lifetime Access unlocks optimization.</li>
-        <li><strong>Review smaller copies.</strong> Compression can affect quality. Check the results before approving any replacement. Replaced originals move to Recently Deleted.</li>
-      </ol>
+      <h2 id="examples">How much space can compression save?</h2>
+      <div class="example">
+        <div>
+          <p class="step">Free scan · Library estimate</p>
+          <h3>6.9 GB in this example</h3>
+          <p>This iPhone’s WOW Number is an estimate for the photos and videos the user allowed the app to scan. The scan didn’t change a single file.</p>
+          <p>You can start with a few items. Live Photos are excluded, and already compact files may have very little room to shrink.</p>
+          <a href="#calculator">Calculate the difference between two file sizes ↓</a>
+        </div>
+        <a href="assets/wow-number.webp" aria-label="Enlarge the example scan report"><img src="assets/wow-number.webp" width="600" height="1304" alt="Free scan report showing 6.9 GB in estimated potential savings"></a>
+      </div>
+      <div class="example">
+        <div>
+          <p class="step">Lifetime Access · Single video comparison</p>
+          <h3>One video went from 774.9 MB to 262.6 MB</h3>
+          <p>The smaller copy used <strong>512.3 MB less space</strong>, a 66.1% reduction for this particular video. Your results depend on the file.</p>
+          <p>Play both versions before choosing which to keep. If you prefer the original, tap <strong>Keep Original</strong>.</p>
+          <p class="note">This is a separate example from the scan above. Replaced originals can still take up space in Recently Deleted. Back up originals you want to keep before replacing them.</p>
+        </div>
+        <a href="assets/compare-video.webp" aria-label="Enlarge the video comparison"><img src="assets/compare-video.webp" width="600" height="1304" alt="Final review showing both video sizes and playback buttons for the original and smaller copy"></a>
+      </div>
     </section>
+    <section id="calculator" aria-labelledby="calc-title">
+      <h2 id="calc-title">Photo and video compression calculator</h2>
+      <noscript><p>Subtract the new copy’s size from the original size. Divide that difference by the original size and multiply by 100 to get the percentage saved.</p><style>#calculator .interactive{display:none}</style></noscript>
+      <div class="interactive">
+      <p>Enter two file sizes in MB to see how much smaller the copy is. Try the video example or use your own numbers.</p>
+      <div class="sizes">
+        <label>Original (MB)<input id="original" type="number" inputmode="decimal" min="0" step="any" value="774.9"></label>
+        <label>New copy (MB)<input id="copy" type="number" inputmode="decimal" min="0" step="any" value="262.6"></label>
+      </div>
+      <output for="original copy" aria-live="polite" aria-atomic="true"></output>
+      <button type="button">Reset to video example</button>
+      </div>
+      <p class="note">No files are uploaded. This compares two known sizes. To estimate potential savings across your library, run the free scan on your iPhone.</p>
+    </section>
+    <script>
+      (() => {
+        const box = document.getElementById('calculator');
+        const [source, copy] = box.querySelectorAll('input');
+        const result = box.querySelector('output');
+        const format = n => n.toLocaleString('en-US', {maximumFractionDigits: 3});
+        function calculate() {
+          const a = source.valueAsNumber, b = copy.valueAsNumber;
+          if (!(a > 0 && b > 0 && a <= 1e9 && b <= 1e9)) {
+            result.textContent = 'Enter two positive file sizes up to 1 billion MB.';
+            return;
+          }
+          const diff = Math.abs(a - b);
+          if (diff === 0) { result.textContent = 'Both files are the same size.'; return; }
+          const pct = diff / a * 100;
+          const label = pct < 0.05 ? 'under 0.1' : (pct < 100 && pct > 99.95 ? 'over 99.9' : pct.toFixed(1));
+          const size = diff < 0.001 ? 'Under 0.001' : format(diff);
+          result.textContent = size + ' MB ' + (a > b ? 'smaller' : 'larger') + (Number.isFinite(pct) ? ' (' + label + '%)' : '');
+        }
+        box.addEventListener('input', calculate);
+        box.querySelector('button').addEventListener('click', () => {
+          source.value = source.defaultValue;
+          copy.value = copy.defaultValue;
+          calculate();
+        });
+        calculate();
+
+      })();
+    </script>
+    <div class="actions"><a class="button" href="https://apps.apple.com/app/apple-store/id6813633542?pt=129481244&amp;ct=StorageCalculator&amp;mt=8">Scan my iPhone for free</a></div>
     <section id="faq" style="scroll-margin-top:110px">
       <h2>Phone Storage Reclaimer FAQ</h2>
       <details open><summary>Does the free scan delete photos or free up space?</summary>
@@ -91,9 +168,9 @@
       <details><summary>Can I compress photos and videos without a subscription?</summary>
         <p>Yes. Phone Storage Reclaimer offers a free scan and an optional one-time Lifetime Access purchase for optimization. Check the App Store for your local price. You can stop after seeing the estimate.</p></details>
       <details><summary>Will my photos look different after compression?</summary>
-        <p>Fine details can change, especially when you zoom in or print large photos. Try a few items first and inspect them at the size you normally use. If you need exact originals, back them up separately before optimizing.</p></details>
+        <p>Start by comparing the two versions at the size you normally view them on your iPhone. Zooming in or printing at poster size can reveal differences in fine details. If you need exact originals, back them up separately before optimizing.</p></details>
       <details><summary>Why did the app skip some photos and videos?</summary>
-        <p>Live Photos are excluded. Some items may be unavailable on your device or already small enough that compression would save very little. Check the scan details to see which items were skipped.</p></details>
+        <p>Live Photos are excluded. Some items may be unavailable on your device or already small enough that compression would save very little. For example, the scan counts a video only if estimated savings reach both 15% and 2 MiB. A 100 MiB video expected to shrink by just 5 MiB falls below the percentage threshold. Check your scan details to see which items were skipped.</p></details>
       <details><summary>Does the app upload my photos?</summary>
         <p>Scanning and optimization happen on your iPhone. The app does not send your media to our servers. No separate account is required. See our <a href="privacy.html">privacy policy</a> for details about local storage and permissions.</p></details>
       <details><summary>Will this change my iCloud Photos library?</summary>
